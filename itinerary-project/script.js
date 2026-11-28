@@ -36,12 +36,12 @@ const DATA = [
     ]
   },
   {
-    label: "Fri Dec 11", sub: "Saigon → Trị An", city: "Trị An", stamp: "TRI AN",
+    label: "Fri Dec 11", sub: "Saigon --> Trị An", city: "Trị An", stamp: "TRI AN",
     stops: [
       {t:"9:00 AM", type:"activity", name:"Check out rental apartment", blurb:""},
-      {t:"10:15 AM", type:"transit", name:"Saigon → Bien Hoa on train", blurb:"SE22 train. Arrives Bien Hoa station 11:00 AM.", photo:"images/bhtrain.jpg"},
-      {t:"11:15 AM", type:"transit", name:"Bien Hoa → Tri An by car", blurb:"stop by MM MegaMarket"},
-      {t:"5:00 PM", type:"activity", name:"Don works remote & Visit Family", blurb:"Online to 1:00 AM Sat."}
+      {t:"10:15 AM", type:"transit", name:"Saigon --> Bien Hoa on train", blurb:"SE22 train. Arrives Bien Hoa station 11:00 AM.", photo:"images/bhtrain.jpg"},
+      {t:"11:15 AM", type:"transit", name:"Bien Hoa --> Tri An by car", blurb:"stop by MM MegaMarket"},
+      {t:"5:00 PM", type:"activity", name:"Don works remote & Visit Family", blurb:"Online to 1:00 AM Sat.",}
     ]
   },
   {
