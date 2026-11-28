@@ -120,15 +120,17 @@ const DATA = [
       {t:"7:00 AM", type:"activity", name:"Check out hotel & Dai Hao Village (Uncle Tho)", blurb:"", note:"Contracted Transportation Service. Keep luggage at Uncle Tho."},
       {t:"11:30 AM", type:"activity", name:"Lunch", blurb:""},
       {t:"1:30 PM", type:"activity", name:"Dai Hao Village (Family Cemetery)", blurb:""},
-      {t:"3:30 PM", type:"transit", name:"Pick up luggage, Dai Hao --> Da Nang. Arrives Da Nang ~7:30 PM", blurb:"Dinner, drop off Uncle Luc at train station first, then proceed to airport", note:"Thuan Phat Transportation Service. Private 4-seater.", badges:["$35"]},
+      {t:"3:00 PM", type:"transit", name:"Pick up luggage, Dai Hao --> Da Nang. Arrives Da Nang ~7:30 PM", blurb:"Dinner, drop off Uncle Luc at train station first, then proceed to airport", note:"Thuan Phat Transportation Service. Private 4-seater.", badges:["$35"]},
+      {t:"7:30 PM", type:"activity", name:"Dinner near Da Nang station with uncle Luc", blurb:"After dinner, walk to train station."},      
+      {t:"8:30 PM", type:"transit", name:"Da nang station --> airport", blurb:"Get uncle Luc situated waiting for train. Don & Giang ride taxi to airport."},      
       {t:"10:30 PM", type:"transit", name:"Uncle Luc Da Nang --> Bien Hoa on SE7 train", blurb:"Arriving Dec 20 at 4:00 PM"},
-      {t:"11:30 PM", type:"transit", name:"Don & Giang DAD --> HAN", blurb:"Vietjet VJ 506. Confirm # ZE3PB2. Arriving Dec 20 at 12:50 AM. Rest at Noi Bai Boutique Hotel.", note:"No need to pick up checked bags at Hanoi airport. Contact hotel in advance for free shuttle pick up", mapLink:"https://maps.app.goo.gl/jeWmDH92fjpL3DRf6", mapLabel:"Noi Bai Boutique Hotel. Expedia Confirm #: 73568148766613", badges:["$30"]}
+      {t:"11:30 PM", type:"transit", name:"Don & Giang DAD --> HAN", blurb:"Vietjet VJ 1508. Confirm # ZE3PB2. Arriving ~1AM. Pick up bags. Rest in airport sleeping pods.", note:"Vietnam customs requires all international-bounded luggages to be sreened thru T2 terminal.", badges:["$30"], mapLink:"https://www.vietjetair.com/en/pages/connecting-flight-procedure-1680240942761", mapLabel:"VietJet Air Baggage Handling Guidelines"}
     ]
   },
   {
     label: "Sun Dec 20", sub: "Tokyo Arrival Day", city: "Tokyo", stamp: "TOKYO\nARR",
     stops: [
-      {t:"6:00 AM", type:"activity", name:"Check out hotel", blurb:"", note:"Collect all belongings, make sure all travel documents are ready and accurate, head to airport."},
+      {t:"5:30 AM", type:"activity", name:"International Terminal T2 check in", blurb:"", note:"Collect all belongings, make sure all travel documents are ready. Check in at VietJet Counter in T2 terminal, check bags, head to security and immigration."},
       {t:"8:20 AM", type:"transit", name:"Don & Giang HAN --> NRT", blurb:"Vietjet VJ 934. Confirm # ZE3PB2. Arriving 3:25 PM JST", badges:["$250"]},
       {t:"Sat 8:37 AM", type:"transit", name:"DFW --> DEN --> NRT (Zack)", blurb:"UA 143. Arriving 3:35 PM JST", photo:["images/tokyo.jpg"]},
       {t:"4:00 PM", type:"activity", name:"Clear customs and immigration", blurb:"", note:"Make sure to complete the Visit Japan Web Form BEFORE arrival. Have all documents ready for inspection."},      
