@@ -187,10 +187,10 @@ const DATA = [
   {
     label: "Wed Dec 23", sub: "Mt. Fuji · Akihabara", city: "Mt. Fuji", stamp: "TOKYO",
     stops: [
-      {t:"7:00 AM", type:"activity", name:"Check out hotel & Mt Fuji Private Tour", blurb:"Klook Tour Booked. Confirm #KKB009572. Picked up & Dropped off at hotel. Back to hotel ~7:00PM.", mapLink:"https://www.klook.com/en-US/activity/100747-mount-fuji-arakurayama-park-oshino-hakkai-kawaguchiko-bus-tour-tokyo/", mapLabel:"Mt Fuji Full Day Tour", photo:["images/fuji.jpg"], badges:["$60 pp"], note:"Use luggage storage service at hotel"},
-      {t:"7:30 PM", type:"activity", name:"Dinner near hotel, then pick up luggage", blurb:""},
-      {t:"8:30 PM", type:"transit", name:"Hotel --> Shinagawa Station", blurb:"Walk ~10 mins from hotel to Hamamatsuchō Sta. Ride JR Yamanote Line from Hamamatsuchō Sta --> Shinagawa Sta.", badges:["~15 min","3 stops"]},
-      {t:"9:28 PM", type:"transit", name:"Shinagawa Station --> Kyoto Station", blurb:"Nozomi Shinkansen 291 — Arriving Kyoto Station ~11:30 PM.", photo:["images/bullet.jpg"], badges:["~2hr","¥19,000 pp (~$120)"], note:"To-the-minute exact departure time. Reserve free oversized-luggage seat if bags exceed 160cm combined dimensions."},
+      {t:"7:00 AM", type:"activity", name:"Check out hotel & Mt Fuji Private Tour", blurb:"Klook Tour Booked. Confirm #KKB009572. Picked up & Dropped off at hotel. Back to hotel ~7:00PM.", mapLink:"https://www.klook.com/en-US/activity/100747-mount-fuji-arakurayama-park-oshino-hakkai-kawaguchiko-bus-tour-tokyo/", mapLabel:"Mt Fuji Full Day Tour", photo:["images/fuji.jpg"], badges:["$60 pp"], note:"Leave luggage at hotel. Only carry light day pack."},
+      {t:"7:30 PM", type:"activity", name:"Pick up luggage, head to Shinagawa Station", blurb:""},
+      {t:"7:45 PM", type:"transit", name:"Hotel --> Shinagawa Station, Dinner", blurb:"Ride ~15mins taxi from hotel to restaurant near Shinagawa Station. Walk to station right after dinner", badges:["~15 min"]},
+      {t:"9:31 PM", type:"transit", name:"Shinagawa Station --> Kyoto Station", blurb:"Shinkansen Nozomi 293 — Arriving Kyoto Station ~11:30 PM.", photo:["images/bullet.jpg"], badges:["~2hr","¥19,000 pp (~$120)"], note:"To-the-minute exact departure time. Reserve free oversized-luggage seat if bags exceed 160cm combined dimensions."},
       {t:"11:59 PM", type:"activity", name:"Check in hotel near Kyoto Station and rest", blurb:"", mapLink:"https://maps.app.goo.gl/AXJG1jCYEXBQKasW8", mapLabel:"Rest at APA Hotel Kyoto Ekihigashi (Expedia Confirm #: 73582049899066)",photo:["images/apakyoto.jpg"], badges:["$115"]}
 
     ]
@@ -575,13 +575,13 @@ const DATA = [
       {t:"11:15 AM", type:"transit", name:"Mount Faber --> Merlion Park", blurb:"• Ride NE Line from HarbourFront --> Outram Park Sta\n• Transfer to EW Line --> Raffles Place Sta (Exit H), 6-min walk to waterfront", badges:["~30mins"]},
       {t:"11:45 AM", type:"activity", name:"Lunch near Raffles Place & Merlion Park", blurb:"Grab lunch near Raffles Place / One Fullerton before heading out to the waterfront"},
       {t:"1:15 PM", type:"activity", name:"Merlion Park", blurb:"• Snap photos with the 8.6m water-spouting Merlion across the bay from Marina Bay Sands\n• Stroll 20 mins along the promenade and across the Helix Bridge toward MBS", photo:["images/merlion.webp"]},
-      {t:"2:15 PM", type:"activity", name:"Marina Bay Sands (MBS)", blurb:"The Shoppes at Marina Bay Sands\n• SkyPark Observation Deck (Level 56)", badges:["S$32–35"], photo:["images/mbs.avif"]},
+      {t:"2:15 PM", type:"activity", name:"Marina Bay Sands (MBS)", blurb:"• The Shoppes at Marina Bay Sands\n• SkyPark Observation Deck (Level 56)", badges:["S$32–35"], photo:["images/mbs.avif"]},
       {t:"4:30 PM", type:"activity", name:"Gardens by the Bay", blurb:"• Cross the Lions Bridge directly from MBS into Gardens by the Bay\n• Explore the air-conditioned Cloud Forest and Flower Dome", badges:["S$46 pp"], photo:["images/gardens.jpg"]},
       {t:"7:45 PM", type:"activity", name:"Garden Rhapsody Light Show", blurb:"• Head to Supertree Grove by 7:30 PM for a good viewing spot\n• Watch the 15-min light-and-music show beneath the towering Supertrees"},
       {t:"8:15 PM", type:"transit", name:"Gardens by the Bay --> MBS Event Plaza", blurb:"Walk back across Lions Bridge through The Shoppes to the waterfront Event Plaza (arrive by 8:45 PM for front-row railings)", badges:["~15mins"]},
-      {t:"9:00 PM", type:"activity", name:"Spectra – A Light & Water Show", blurb:"• Watch the 15-minute fountain, laser, and projection show over Marina Bay at the Event Plaza", badges:["Free"], photo:["images/spectra.webp"]},
+      {t:"9:00 PM", type:"activity", name:"Spectra – A Light & Water Show", blurb:"Watch the 15-minute fountain, laser, and projection show over Marina Bay at the Event Plaza", badges:["Free"], photo:["images/spectra.webp"]},
       {t:"9:20 PM", type:"transit", name:"MBS --> Lau Pa Sat", blurb:"• Enter Bayfront MRT (DT16) right beneath MBS\n• Ride DT Line (Blue Line, 1 stop) to Telok Ayer Sta (Exit A), 3-min walk to Lau Pa Sat", badges:["~10mins"]},
-      {t:"9:35 PM", type:"activity", name:"Dinner at Lau Pa Sat Night Market", blurb:"• Head straight to Boon Tat Street (Satay Street) for charcoal-grilled satay (open until 3:00 AM)", photo:["images/laupasat.webp"]},
+      {t:"9:35 PM", type:"activity", name:"Dinner at Lau Pa Sat Night Market", blurb:"Head straight to Boon Tat Street (Satay Street) for charcoal-grilled satay (open until 3:00 AM)", photo:["images/laupasat.webp"]},
       {t:"10:45 PM", type:"transit", name:"Lau Pa Sat --> Novena", blurb:"• Walk 5 mins to Raffles Place MRT (NS26)\n• Ride NS Line (Red Line) northbound directly to Novena Sta (6 stops, no transfers)", badges:["~20mins"]},
       {t:"11:15 PM", type:"activity", name:"Rest at hotel", blurb:""}
     ]
@@ -640,6 +640,164 @@ const DATA = [
   }
   render();
   setInterval(render, 1000);
+})();
+
+(function destinationWeather(){
+  const grid = document.getElementById('destination-weather-grid');
+  if (!grid) return;
+
+  const destinations = [
+    {
+      country: 'Vietnam',
+      timeZone: 'Asia/Ho_Chi_Minh',
+      cities: [
+        { name: 'Sapa', latitude: 22.3364, longitude: 103.8438 },
+        { name: 'Ha Noi', latitude: 21.0285, longitude: 105.8542 },
+        { name: 'Da Nang', latitude: 16.0544, longitude: 108.2022 },
+        { name: 'Ho Chi Minh City', latitude: 10.8231, longitude: 106.6297 }
+      ]
+    },
+    {
+      country: 'Japan',
+      timeZone: 'Asia/Tokyo',
+      cities: [
+        { name: 'Tokyo', latitude: 35.6762, longitude: 139.6503 },
+        { name: 'Osaka', latitude: 34.6937, longitude: 135.5023 }
+      ]
+    },
+    {
+      country: 'Singapore',
+      timeZone: 'Asia/Singapore',
+      cities: [
+        { name: 'Singapore', latitude: 1.3521, longitude: 103.8198 }
+      ]
+    }
+  ];
+  const weatherDescriptions = {
+    0: ['☀️', 'Clear sky'],
+    1: ['🌤️', 'Mainly clear'],
+    2: ['⛅', 'Partly cloudy'],
+    3: ['☁️', 'Overcast'],
+    45: ['🌫️', 'Fog'],
+    48: ['🌫️', 'Rime fog'],
+    51: ['🌦️', 'Light drizzle'],
+    53: ['🌦️', 'Drizzle'],
+    55: ['🌧️', 'Heavy drizzle'],
+    56: ['🌧️', 'Freezing drizzle'],
+    57: ['🌧️', 'Heavy freezing drizzle'],
+    61: ['🌦️', 'Light rain'],
+    63: ['🌧️', 'Rain'],
+    65: ['🌧️', 'Heavy rain'],
+    66: ['🌧️', 'Freezing rain'],
+    67: ['🌧️', 'Heavy freezing rain'],
+    71: ['🌨️', 'Light snow'],
+    73: ['🌨️', 'Snow'],
+    75: ['❄️', 'Heavy snow'],
+    77: ['🌨️', 'Snow grains'],
+    80: ['🌦️', 'Light showers'],
+    81: ['🌧️', 'Showers'],
+    82: ['🌧️', 'Heavy showers'],
+    85: ['🌨️', 'Snow showers'],
+    86: ['❄️', 'Heavy snow showers'],
+    95: ['⛈️', 'Thunderstorm'],
+    96: ['⛈️', 'Thunderstorm with hail'],
+    99: ['⛈️', 'Thunderstorm with heavy hail']
+  };
+  const cardElements = [];
+  const weatherEntries = [];
+
+  destinations.forEach(destination => {
+    const card = document.createElement('section');
+    card.className = 'destination-card';
+    const heading = document.createElement('div');
+    heading.className = 'destination-card-heading';
+    const country = document.createElement('h3');
+    country.textContent = destination.country;
+    const clock = document.createElement('time');
+    clock.className = 'destination-time mono';
+    clock.dateTime = new Date().toISOString();
+    clock.setAttribute('aria-label', `${destination.country} local time`);
+    const date = document.createElement('span');
+    date.className = 'destination-date';
+    const timeContainer = document.createElement('div');
+    timeContainer.append(date, clock);
+    heading.append(country, timeContainer);
+
+    const cityList = document.createElement('ul');
+    cityList.className = 'destination-cities';
+    const cities = destination.cities.map(city => {
+      const item = document.createElement('li');
+      item.className = 'destination-city';
+      const name = document.createElement('span');
+      name.className = 'destination-city-name';
+      name.textContent = city.name;
+      const condition = document.createElement('span');
+      condition.className = 'destination-condition';
+      condition.setAttribute('aria-busy', 'true');
+      condition.textContent = 'Loading weather…';
+      item.append(name, condition);
+      cityList.append(item);
+      return { ...city, condition };
+    });
+    card.append(heading, cityList);
+    grid.append(card);
+    cardElements.push({ destination, clock, date });
+    weatherEntries.push(...cities);
+    cities.forEach(city => loadCityWeather(city));
+  });
+
+  function updateClocks(){
+    const now = new Date();
+    cardElements.forEach(({ destination, clock, date }) => {
+      clock.textContent = new Intl.DateTimeFormat('en', {
+        timeZone: destination.timeZone,
+        hour: 'numeric',
+        minute: '2-digit',
+        second: '2-digit',
+        timeZoneName: 'short'
+      }).format(now);
+      clock.dateTime = now.toISOString();
+      date.textContent = new Intl.DateTimeFormat('en', {
+        timeZone: destination.timeZone,
+        weekday: 'short',
+        month: 'short',
+        day: 'numeric'
+      }).format(now);
+    });
+  }
+
+  async function loadCityWeather(city){
+    const params = new URLSearchParams({
+      latitude: city.latitude,
+      longitude: city.longitude,
+      current: 'temperature_2m,weather_code',
+      temperature_unit: 'fahrenheit',
+      timezone: 'auto'
+    });
+    try {
+      const response = await fetch(`https://api.open-meteo.com/v1/forecast?${params}`);
+      if (!response.ok) throw new Error(`Weather request failed (${response.status})`);
+      const data = await response.json();
+      const current = data.current;
+      if (!current || !Number.isFinite(current.temperature_2m) || !Number.isFinite(current.weather_code)) {
+        throw new Error('Weather response did not include current conditions');
+      }
+      const [icon, description] = weatherDescriptions[current.weather_code] || ['🌡️', 'Current conditions'];
+      city.condition.removeAttribute('aria-busy');
+      city.condition.textContent = '';
+      const temperature = document.createElement('strong');
+      temperature.textContent = `${Math.round(current.temperature_2m)}°F`;
+      city.condition.append(`${icon} `, temperature, ` · ${description}`);
+    } catch (error) {
+      console.error(`Unable to load current weather for ${city.name}:`, error);
+      city.condition.removeAttribute('aria-busy');
+      city.condition.textContent = 'Weather unavailable';
+    }
+  }
+
+  updateClocks();
+  setInterval(updateClocks, 1000);
+  setInterval(() => weatherEntries.forEach(loadCityWeather), 15 * 60 * 1000);
 })();
 
 const tabsEl = document.getElementById('tabs');

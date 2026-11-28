@@ -244,6 +244,92 @@
   header.hero .route .flag-shape.flag-wide{
     height:17px;
   }
+  .destination-weather{
+    max-width:960px;
+    margin:0 0 16px;
+  }
+  .destination-weather > h2{
+    margin:0 0 10px;
+    color:var(--ink-soft);
+    font:500 11px 'JetBrains Mono', monospace;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+  }
+  .destination-weather-grid{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:10px;
+    text-align:left;
+  }
+  .destination-card{
+    min-width:0;
+    padding:12px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    background:rgba(248,246,240,0.82);
+  }
+  .destination-card-heading{
+    display:flex;
+    align-items:flex-start;
+    justify-content:space-between;
+    gap:8px;
+    padding-bottom:9px;
+    border-bottom:1px solid var(--line);
+  }
+  .destination-card h3{
+    margin:0;
+    font:700 15px 'Shippori Mincho',serif;
+  }
+  .destination-time{
+    display:block;
+    color:var(--accent-red);
+    font:500 12px 'JetBrains Mono',monospace;
+    font-variant-numeric:tabular-nums;
+    text-align:right;
+    white-space:nowrap;
+  }
+  .destination-date{
+    display:block;
+    margin-top:3px;
+    color:var(--accent-red);
+    font:500 12px 'JetBrains Mono',monospace;
+    font-variant-numeric:tabular-nums;
+    text-align:right;
+  }
+  .destination-cities{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:7px;
+    margin:9px 0 0;
+    padding:0;
+    list-style:none;
+  }
+  .destination-city{
+    min-width:0;
+    padding:7px 8px;
+    border-radius:6px;
+    background:rgba(30,42,68,0.045);
+  }
+  .destination-city-name{
+    display:block;
+    color:var(--ink);
+    font-size:11px;
+    font-weight:600;
+    overflow-wrap:anywhere;
+  }
+  .destination-condition{
+    display:block;
+    margin-top:3px;
+    color:var(--ink-soft);
+    font-size:10px;
+    line-height:1.35;
+  }
+  .destination-condition strong{
+    color:var(--ink);
+    font:500 11px 'JetBrains Mono',monospace;
+    white-space:nowrap;
+  }
+  .destination-condition[aria-busy="true"]{font-style:italic;}
 
   .layout{
     max-width:960px;
@@ -609,6 +695,8 @@
   .todo-more{color:var(--ink-soft); font-size:14px; font-style:italic; padding-left:27px;}
 
   @media (max-width:760px){
+    .destination-weather{margin-bottom:16px;}
+    .destination-weather-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
     .layout{
       align-items:flex-start;
       gap:8px;
@@ -863,6 +951,8 @@
   }
 
   @media (max-width:480px){
+    .destination-weather-grid{grid-template-columns:minmax(0,1fr);}
+    .destination-card{padding:10px;}
     .stop{grid-template-columns:74px 20px 1fr;}
     .ticket-head{flex-direction:column; align-items:flex-start; gap:10px;}
   }
