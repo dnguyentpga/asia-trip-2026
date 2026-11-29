@@ -486,7 +486,7 @@ const DATA = [
   {
     label: "Thu Dec 31", sub: "Ninh Binh · NYE Hanoi", city: "Hanoi", stamp: "HANOI",
     stops: [
-      {t:"6:30 AM", type:"activity", name:"Drop luggage at La Santé Hotel", blurb:"Stop by hotel to drop luggage. Check in later in the day."},
+      {t:"6:30 AM", type:"activity", name:"Sapa Train Arrival, drop luggage at La Santé Hotel", blurb:"Stop by hotel to drop luggage. Check in later in the day."},
       {t:"8:00 AM", type:"activity", name:"Breakfast and walk", blurb:""},
       {t:"9:00 AM", type:"activity", name:"Ho Chi Minh Museum & Mausoleum", blurb:"", photo:["images/hcmmau.jpg"]},
       {t:"12:30 PM", type:"activity", name:"Lunch", blurb:""},
