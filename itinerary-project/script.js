@@ -76,7 +76,7 @@ const DATA = [
   {
     label: "Tue Dec 15", sub: "Phu Quoc", city: "Phu Quoc", stamp: "PHU\nQUOC",
     stops: [
-      {t:"8:00 AM", type:"activity", name:"Check out Labe Phú Quốc Hotel", blurb:"Use luggage storage service at hotel"},      
+      {t:"8:00 AM", type:"activity", name:"Check out Labe Phú Quốc Hotel", note:"Leave luggage at hotel storage"},      
       {t:"9:00 AM", type:"activity", name:"Private Coral Snorkel Trip + Meals", blurb:"Depart from An Thoi port", photo:["images/cano.jpeg"], mapLink:"https://kiengiangtravel.vn/bang-gia-thue-cano-phu-quoc/", mapLabel:"Thuê Cano Phú Quốc", badges:["6hrs","$146"]},
       {t:"4:00 PM", type:"activity", name:"Stop by hotel, pick up luggage", blurb:""},   
       {t:"5:00 PM", type:"activity", name:"Khai Hoan Fish Sauce Barrel House", blurb:"Doanh Nghiệp Tư Nhân Hải Sản Khải Hoàn.", photo:["images/fishsauce.jpg"]},
@@ -130,7 +130,7 @@ const DATA = [
   {
     label: "Sun Dec 20", sub: "Tokyo Arrival Day", city: "Tokyo", stamp: "TOKYO\nARR",
     stops: [
-      {t:"5:30 AM", type:"activity", name:"International Terminal T2 check in", blurb:"", note:"Collect all belongings, make sure all travel documents are ready. Check in at VietJet Counter in T2 terminal, check bags, head to security and immigration."},
+      {t:"5:30 AM", type:"activity", name:"HAN International Terminal T2 check in", blurb:"", note:"Collect all belongings, make sure all travel documents are ready. Check in at VietJet Counter in T2 terminal, check bags, head to security and immigration."},
       {t:"8:20 AM", type:"transit", name:"Don & Giang HAN --> NRT", blurb:"Vietjet VJ 934. Confirm # ZE3PB2. Arriving 3:25 PM JST", badges:["$250"]},
       {t:"Sat 8:37 AM", type:"transit", name:"DFW --> DEN --> NRT (Zack)", blurb:"UA 143. Arriving 3:35 PM JST", photo:["images/tokyo.jpg"]},
       {t:"4:00 PM", type:"activity", name:"Clear customs and immigration", blurb:"", note:"Make sure to complete the Visit Japan Web Form BEFORE arrival. Have all documents ready for inspection."},      
