@@ -10,8 +10,8 @@ const DATA = [
     stops: [
       {t:"10:00 AM", type:"activity", name:"Check out Thanh Long Hotel", blurb:""},
       {t:"2:00 PM", type:"activity", name:"Check in Service Apartment", blurb:"", mapLink:"https://maps.app.goo.gl/8VN6HkrqQnFzD7qw7", mapLabel:"Stay at Masteri Thao Dien (Expedia Confirm #: 73548621935496)"},        
-      {t:"3:00 PM", type:"activity", name:"Ride Metro & Visit Independence Palace", blurb:"", photo:"images/indpalace.png"},
-      {t:"5:00 PM", type:"activity", name:"Don works remote & Dinner with uncle", blurb:"Online to 1:00 AM Tue."}
+      {t:"3:00 PM", type:"activity", name:"Ride Metro, Walk Central District and visit Jins store (Saigon Centre)", blurb:"", photo:"images/hcmcmetro.webp"},
+      {t:"5:00 PM", type:"activity", name:"Don works remote", blurb:"Online to 1:00 AM Tue."}
     ]
   },
   {
@@ -24,8 +24,8 @@ const DATA = [
   {
     label: "Wed Dec 9", sub: "Saigon", city: "Saigon", stamp: "SAIGON",
     stops: [
-      {t:"10:00 AM", type:"activity", name:"War Remnants Museum", blurb:"", photo:["images/warrem.jpg"], badges:["6 hrs"]},
-      {t:"5:00 PM", type:"activity", name:"Don works remote & Pho Di Bo & City Bus", blurb:"Online to 1:00 AM Thu.", photo:"images/phodibohcmc.jpg"}
+      {t:"10:00 AM", type:"activity", name:"Indepedence Palace & War Remnants Museum", blurb:"", photo:["images/indpalace.png","images/warrem.jpg"], badges:["6 hrs"]},
+      {t:"5:00 PM", type:"activity", name:"Don works remote & Pho Di Bo", blurb:"Online to 1:00 AM Thu.", photo:"images/phodibohcmc.jpg"}
     ]
   },
   {
@@ -39,9 +39,9 @@ const DATA = [
     label: "Fri Dec 11", sub: "Saigon --> Trị An", city: "Trị An", stamp: "TRI AN",
     stops: [
       {t:"9:00 AM", type:"activity", name:"Check out rental apartment", blurb:""},
-      {t:"10:15 AM", type:"transit", name:"Saigon --> Bien Hoa on train", blurb:"SE22 train. Arrives Bien Hoa station 11:00 AM.", photo:"images/bhtrain.jpg"},
+      {t:"10:15 AM", type:"transit", name:"Saigon --> Bien Hoa", blurb:"Ride taxi to Bien Hoa station. Arriving ~11:00 AM."},
       {t:"11:15 AM", type:"transit", name:"Bien Hoa --> Tri An by car", blurb:"stop by MM MegaMarket"},
-      {t:"5:00 PM", type:"activity", name:"Don works remote & Visit Family", blurb:"Online to 1:00 AM Sat.",}
+      {t:"5:00 PM", type:"activity", name:"Don works remote & Visit Family", blurb:"Online to 1:00 AM Sat."}
     ]
   },
   {
