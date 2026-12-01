@@ -1,8 +1,8 @@
 const DATA = [
   {
-    label: "Sat Dec 5", sub: "Houston → Saigon", city: "Saigon", stamp: "SGN\nARR",
+    label: "Sat Dec 5", sub: "Houston --> Saigon", city: "Saigon", stamp: "SGN\nARR",
     stops: [
-      {t:"7:00 AM", type:"transit", name:"IAH → SGN", blurb:"AS 453, AS 119, KE 479 (booked & confirmed). Arrives Sun Dec 6, 11:20 PM.", photo:"images/hcmc.jpg", badges:["~28 hrs"], mapLink:"https://maps.app.goo.gl/XU3XtWifTQuBfFcFA", mapLabel:"Rest at Thanh Long Bach Dang Hotel (Expedia Confirm #: 73548618531876)"}
+      {t:"6:00 AM", type:"transit", name:"IAH --> SGN", blurb:"AS 453, AS 119, KE 479 (booked & confirmed). Arrives Sun Dec 6, 11:20 PM.", photo:"images/hcmc.jpg", badges:["~28 hrs"], mapLink:"https://maps.app.goo.gl/XU3XtWifTQuBfFcFA", mapLabel:"Rest at Thanh Long Bach Dang Hotel (Expedia Confirm #: 73548618531876)"}
     ]
   },
   {
@@ -190,9 +190,9 @@ const DATA = [
     label: "Wed Dec 23", sub: "Mt. Fuji · Akihabara", city: "Mt. Fuji", stamp: "TOKYO",
     stops: [
       {t:"7:00 AM", type:"activity", name:"Check out hotel & Mt Fuji Private Tour", blurb:"Klook Tour Booked. Confirm #KKB009572. Picked up & Dropped off at hotel. Back to hotel ~7:00PM.", mapLink:"https://www.klook.com/en-US/activity/100747-mount-fuji-arakurayama-park-oshino-hakkai-kawaguchiko-bus-tour-tokyo/", mapLabel:"Mt Fuji Full Day Tour", photo:["images/fuji.jpg"], badges:["$60 pp"], note:"Leave luggage at hotel. Only carry light day pack."},
-      {t:"7:30 PM", type:"activity", name:"Pick up luggage, head to Shinagawa Station", blurb:""},
-      {t:"7:45 PM", type:"transit", name:"Hotel --> Shinagawa Station, Dinner", blurb:"Ride ~15mins taxi from hotel to restaurant near Shinagawa Station. Walk to station right after dinner", badges:["~15 min"]},
-      {t:"9:31 PM", type:"transit", name:"Shinagawa Station --> Kyoto Station", blurb:"Shinkansen Nozomi 293 — Arriving Kyoto Station ~11:30 PM.", photo:["images/bullet.jpg"], badges:["~2hr","¥19,000 pp (~$120)"], note:"To-the-minute exact departure time. Reserve free oversized-luggage seat if bags exceed 160cm combined dimensions."},
+      {t:"7:00 PM", type:"activity", name:"Pick up luggage, head to Shinagawa Station", blurb:""},
+      {t:"7:15 PM", type:"transit", name:"Hotel --> Shinagawa Station, Dinner", blurb:"Ride ~15mins taxi from hotel to restaurant near Shinagawa Station. Walk to station right after dinner", badges:["~15 min"]},
+      {t:"9:19 PM", type:"transit", name:"Shinagawa Station --> Kyoto Station", blurb:"Shinkansen Nozomi 291 — Arriving Kyoto Station ~11:30 PM. Tickets booked. Reservation #: 2006", photo:["images/bullet.jpg"], badges:["~2hr","¥16,000 pp (~$100)"], note:"To-the-minute exact departure time. Reserve free oversized-luggage seat if bags exceed 160cm combined dimensions."},
       {t:"11:59 PM", type:"activity", name:"Check in hotel near Kyoto Station and rest", blurb:"", mapLink:"https://maps.app.goo.gl/AXJG1jCYEXBQKasW8", mapLabel:"Rest at APA Hotel Kyoto Ekihigashi (Expedia Confirm #: 73582049899066)",photo:["images/apakyoto.jpg"], badges:["$115"]}
 
     ]
