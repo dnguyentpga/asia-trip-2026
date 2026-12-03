@@ -2,14 +2,14 @@ const DATA = [
   {
     label: "Sat Dec 5", sub: "Houston --> Saigon", city: "Saigon", stamp: "SGN\nARR",
     stops: [
-      {t:"6:00 AM", type:"transit", name:"IAH --> SGN", blurb:"AS 453, AS 119, KE 479 (booked & confirmed). Arrives Sun Dec 6, 11:20 PM.", photo:"images/hcmc.jpg", badges:["~28 hrs"], mapLink:"https://maps.app.goo.gl/XU3XtWifTQuBfFcFA", mapLabel:"Rest at Thanh Long Bach Dang Hotel (Expedia Confirm #: 73548618531876)"}
+      {t:"6:00 AM", type:"transit", name:"IAH --> SGN", blurb:"AS 280, AS 119, KE 479 (booked & confirmed). Arrives Sun Dec 6, 11:50 PM.", photo:"images/hcmc.jpg", badges:["~28 hrs"], mapLink:"https://maps.app.goo.gl/XU3XtWifTQuBfFcFA", mapLabel:"Rest at Thanh Long Bach Dang Hotel (Expedia Confirm #: 73548618531876)"}
     ]
   },
   {
     label: "Mon Dec 7", sub: "Saigon", city: "Saigon", stamp: "SAIGON",
     stops: [
       {t:"10:00 AM", type:"activity", name:"Check out Thanh Long Hotel", blurb:""},
-      {t:"2:00 PM", type:"activity", name:"Check in Service Apartment", blurb:"", mapLink:"https://maps.app.goo.gl/8VN6HkrqQnFzD7qw7", mapLabel:"Stay at Masteri Thao Dien (Expedia Confirm #: 73548621935496)"},        
+      {t:"1:00 PM", type:"activity", name:"Check in Service Apartment, Lunch", blurb:"", mapLink:"https://maps.app.goo.gl/8VN6HkrqQnFzD7qw7", mapLabel:"Stay at Masteri Thao Dien (Expedia Confirm #: 73548621935496)"},        
       {t:"3:00 PM", type:"activity", name:"Ride Metro, Walk Central District and visit Jins store (Saigon Centre)", blurb:"", photo:"images/hcmcmetro.webp"},
       {t:"5:00 PM", type:"activity", name:"Don works remote", blurb:"Online to 1:00 AM Tue."}
     ]
